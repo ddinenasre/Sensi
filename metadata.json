@@ -1,0 +1,6 @@
+{
+  "name": "ApexAim",
+  "description": "Determine and store perfect aim settings, calibrate 3DTouch pressure, design custom crosshairs, and sync profiles across platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
